@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">MonPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="accueil" class="hero-section">
+    <div class="hero-content">
+        <h1>Bonjour, je suis <span class="highlight">Jinene</span> </h1>
+        <p>Développeuse / Créatrice de solutions web douces, interactives et pétillantes.</p>
+        <a href="#projets" class="btn">Découvrir mon univers 🌸</a>
+    </div>
+</section>
+
+<section class="stats-section">
+    <div class="stats-container">
+        <div class="stat-card">
+            <h2>+10</h2>
+            <p>Projets Réalisés</p>
+        </div>
+        <div class="stat-card">
+            <h2>100%</h2>
+            <p>Créativité & Passion</p>
+        </div>
+        <div class="stat-card">
+            <h2>3 Ans</h2>
+            <p>De Code & de Design</p>
+        </div>
+    </div>
+</section>
+
+<section id="projets" class="projects-section">
+    <h2>Mes Réalisations 🎀</h2>
+    <p style="text-align: center; color: #881337; margin-bottom: 40px; font-weight: 500;">Clique sur un projet pour voir son histoire en détails !</p>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-img" style="background-image: url('osurvie.png');"></div>
+            <div class="project-info">
+                <h3>O'Survie</h3>
+                <p>Site réalisé par la demande d'un client et conçu en fontion de ses critères.</p>
+                <a href="projet-1.html" class="btn-secondary">Découvrir le projet →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-img" style="background-image: url('aquaponie.JPG');"></div>
+            <div class="project-info">
+                <h3>Nourir la ville de demain</h3>
+                <p>Conception et création d'un cycle d'aquaponie</p>
+                <a href="projet-2.html" class="btn-secondary">Decouvrir le projet →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-img" style="background-image: url('poissonvsrequin.jpg');"></div>
+            <div class="project-info">
+                <h3>Poisson contre requin</h3>
+                <p>Mon premier jeu réalisé dans un cadre scolaire</p>
+                <a href="projet-3.html" class="btn-secondary">Decouvrir le projet →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact-section">
+    <h2>Me Contacter 💕</h2>
+    <form id="contact-form">
+        <input type="text" placeholder="Nom" required>
+        <input type="email" placeholder="Adresse Mail" required>
+        <textarea placeholder="Écrir un message..." rows="5" required></textarea>
+        <button type="submit" class="btn">Envoyer ✨</button>
+    </form>
+</section>
+
+</body>
+</html>

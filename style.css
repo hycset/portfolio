@@ -1,0 +1,365 @@
+/* ==========================================================================
+   1. RÉINITIALISATION & STYLES GLOBAUX (Pour tout le site)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff1f2; /* Fond rose pâle ultra doux */
+    color: #4c0519; /* Écriture marron/rose très foncé pour la lisibilité */
+    line-height: 1.6;
+}
+
+/* Barre de navigation commune */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 241, 242, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    border-bottom: 1px solid #ffe4e6;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #db2777; /* Rose fuchsia girly */
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: #881337;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #db2777;
+}
+
+/* Boutons principaux */
+.btn {
+    display: inline-block;
+    background-color: #db2777;
+    color: #ffffff;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 50px; /* Très arrondi et doux */
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.2s;
+    box-shadow: 0 4px 15px rgba(219, 39, 119, 0.2);
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #f43f5e;
+}
+
+
+/* ==========================================================================
+   2. STYLES DE LA PAGE D'ACCUEIL (code.html)
+   ========================================================================== */
+
+/* Section Accueil / Hero */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    background: radial-gradient(circle at top, #ffe4e6 0%, #fff1f2 100%);
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #9f1239;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.highlight {
+    color: #db2777;
+}
+
+/* Section Chiffres Clés */
+.stats-section {
+    background-color: #ffe4e6;
+    padding: 60px 20px;
+    border-top: 1px solid #fecdd3;
+    border-bottom: 1px solid #fecdd3;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.stat-card {
+    text-align: center;
+    min-width: 200px;
+}
+
+.stat-card h2 {
+    font-size: 3rem;
+    color: #db2777;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    color: #9f1239;
+    font-weight: 500;
+}
+
+/* Grille des projets (Accueil) */
+.projects-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 20px;
+}
+
+.projects-section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #db2777;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #fecdd3;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(219, 39, 119, 0.1);
+}
+
+.project-img {
+    height: 220px;
+    background-color: #ffe4e6;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.project-info {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.project-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #881337;
+}
+
+.project-info p {
+    color: #9f1239;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.btn-secondary {
+    display: inline-block;
+    color: #db2777;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.btn-secondary:hover {
+    color: #f43f5e;
+    transform: translateX(3px);
+}
+
+/* Formulaire de Contact */
+.contact-section {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #db2777;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact-form input, #contact-form textarea {
+    background-color: #ffffff;
+    border: 2px solid #fecdd3;
+    color: #4c0519;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#contact-form input:focus, #contact-form textarea:focus {
+    border-color: #db2777;
+}
+
+#contact-form input::placeholder, #contact-form textarea::placeholder {
+    color: #fda4af;
+}
+
+
+/* ==========================================================================
+   3. STYLES DES PAGES DÉTAILS DE PROJET (projet-1.html, etc.)
+   ========================================================================== */
+
+.project-detail-container {
+    max-width: 900px;
+    margin: 120px auto 80px auto;
+    padding: 0 20px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #db2777;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.back-link:hover {
+    transform: translateX(-3px);
+}
+
+.project-header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #db2777;
+}
+
+.project-meta {
+    color: #9f1239;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.project-hero-img {
+    width: 100%;
+    height: 400px;
+    background-color: #ffe4e6;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    margin-bottom: 50px;
+    border: 2px solid #fecdd3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #db2777;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.project-body-section {
+    margin-bottom: 50px;
+}
+
+.project-body-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #db2777;
+    border-bottom: 2px solid #fecdd3;
+    padding-bottom: 10px;
+}
+
+.project-body-section p {
+    color: #4c0519;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.tech-tags {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background-color: #ffe4e6;
+    color: #db2777;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 1px solid #fecdd3;
+}
+
+.visit-btn {
+    display: inline-block;
+    background-color: #db2777;
+    color: #ffffff;
+    padding: 16px 32px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: transform 0.2s, background-color 0.2s;
+    box-shadow: 0 4px 15px rgba(219, 39, 119, 0.2);
+}
+
+.visit-btn:hover {
+    transform: scale(1.03);
+    background-color: #f43f5e;
+}
